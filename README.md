@@ -317,6 +317,23 @@ Performance: unknown\
   - Sunlight and torchlight<br>
 </details>
 
+## Java / libGDX
+
+### [archan0621/voxelite-starter](https://github.com/archan0621/voxelite-starter)
+![Last commit](https://img.shields.io/github/last-commit/archan0621/voxelite-starter)
+![License: Apache-2.0](https://img.shields.io/github/license/archan0621/voxelite-starter)
+![Stars](https://img.shields.io/github/stars/archan0621/voxelite-starter)\
+Type: Other unique (single-player sandbox template)\
+Performance: 1,115.8 render-loop FPS on Apple M4 Pro at 1920×1080, default 3-chunk view radius, stationary at spawn, VSync disabled, 12-second average after warm-up.\
+![Voxelite Starter gameplay](images/voxelite-starter.png)
+<details>
+  <summary>Features</summary>
+  - Procedural world generation<br>
+  - First-person movement, gravity and collision<br>
+  - Breaking and placing blocks<br>
+  - Saving and loading chunk edits<br>
+</details>
+
 ## JavaScript / TypeScript
 
 ### [VoxelSrv/voxelsrv](https://github.com/VoxelSrv/voxelsrv) (play [here](http://voxelsrv-master.pb4.eu/))
